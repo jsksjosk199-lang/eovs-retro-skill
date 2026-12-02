@@ -2,6 +2,8 @@
 
 [English guide](README.en.md) · [Skill 入口](eovs-retro/SKILL.md) · [合成案例](eovs-retro/assets/demo-match.json)
 
+[![自动回归测试](https://github.com/jsksjosk199-lang/eovs-retro-skill/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/jsksjosk199-lang/eovs-retro-skill/actions/workflows/ci.yml) · Python 3.12 · Linux / Windows
+
 
 **把八季度比赛看明白，把利润、现金和排名的差距算明白。**
 

@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · [Skill instructions](eovs-retro/SKILL.md) · [MIT license](LICENSE)
 
+[![Regression checks](https://github.com/jsksjosk199-lang/eovs-retro-skill/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/jsksjosk199-lang/eovs-retro-skill/actions/workflows/ci.yml) · Python 3.12 · Linux / Windows
+
 A Chinese-language Agent Skill for the EOVS low-carbon enterprise operation simulation. Reconcile pricing, demand, staffing, production, inventories, cash, equity and carbon compliance across quarters; compare decisions with competitors and inspect Excel formulas. The workflow grew out of an anonymized retrospective of a campus competition, not a guarantee of future results. The public Skill was packaged after the event.
 
 ## Reproduce the synthetic demo
