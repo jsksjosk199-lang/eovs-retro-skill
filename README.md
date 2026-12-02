@@ -1,4 +1,7 @@
-# EOVS复盘Skill · eovs-retro
+# EOVS 复盘 Skill｜企业运营仿真、Excel 核账与数据复盘
+
+[English guide](README.en.md) · [Skill 入口](eovs-retro/SKILL.md) · [合成案例](eovs-retro/assets/demo-match.json)
+
 
 **把八季度比赛看明白，把利润、现金和排名的差距算明白。**
 
@@ -57,7 +60,7 @@ python -B eovs-retro/scripts/audit_match.py eovs-retro/assets/demo-match.json --
 python -B -m unittest discover -s tests -v
 ```
 
-合成演示的核账结果应为60项通过、0失败、3条经营提示。17项行为测试覆盖未知数据、旧欠重复扣除、未提交CEA、人员瓶颈、利差重复累计、其他负债、公式问题和隐私报告。
+2026-12-02 使用 Python 3.12.16 / openpyxl 3.1.5 重新运行：合成演示的核账结果为 **60 项通过、0 失败、3 条经营提示**，**17/17 项**行为测试通过。行为测试覆盖未知数据、旧欠重复扣除、未提交CEA、人员瓶颈、利差重复累计、其他负债、公式问题和隐私报告。
 
 实际工作簿可只读检查：
 
@@ -76,3 +79,5 @@ python -B eovs-retro/scripts/inspect_xlsx.py current.xlsx --out inspection-outpu
 ## 开源协议
 
 本项目采用 **[MIT License](LICENSE)**，可使用、修改和分发，也可用于商业项目，需保留版权及许可声明。许可证适用于仓库内的原创内容，不授予EOVS平台、他人教材、视频、标识或私有比赛数据的权利。
+
+欢迎有真实复盘、教学或 Excel 核账需求的同学试用；如果对你有帮助，可以 Star 收藏。公开 [反馈](https://github.com/jsksjosk199-lang/eovs-retro-skill/issues) 仅使用合成或脱敏数据。
